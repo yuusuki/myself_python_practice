@@ -1,0 +1,54 @@
+#                                                                                                           range语句
+# 序列类型：其内容可以一个一个取出的数据类型
+"""语法一：range(num)可以获取一个从0开始，到num结束的数字序列（不包括num）
+range（num1,num2）表示从num1开始，到num2结束（不包括num）
+range(num1,num2,step)表示获得一个从num1开始，到num2结束的数字序列（数字之间间隔step）"""
+count=0
+num=1145
+for i in range(1,num):# 规范上讲，这个i是不建议直接在for外访问的，如果一定要访问，建议预先定义一遍i
+    if i%2==0:
+        count+=1
+print(f"从0到1145之间（不包括1145）共有{count}个偶数")
+#                                                                              for 循环的嵌套运用
+# continue用于终结本次循环，直接进入下一次循环
+# break用于直接结束整个循环
+
+#                                                                                        函数
+# 函数组织好的，可重复使用的，用来实现特定功能的代码段。如：len（）用于数长度
+# 下面尝试开发一个同len功能的函数 # 开发函数用  def 「函数命名」 （data）:「下面输入作为函数的代码」
+count=0
+print(name)
+for i in name:
+    count+=1
+print(count)
+# 以上代码的功能完全等于以下代码
+
+#                                                                              函数的基础定义形式
+print(len(name))
+def meow():
+    print("meow")# 定义函数  注意冒号和空格缩进
+meow()# 调用函数
+# 补充一个小功能：\n可以作为换行符号使一个print里面可以输出两行内容
+
+#                                                                                    函数的传入参数
+def add (x,y):# xy叫形式参数，应用逗号隔开
+    """
+    可以实现接收两个参数并使两数相加的功能
+    :param x: 一个参数
+    :param y: 另一个参数
+    :return: 返回
+    """
+    result=x+y
+    print(f"计算结果是{result}")
+add(9,4)# 9和4叫实际参数（参数可以使用也可以不使用）
+def check(x):
+    if x>=37.3:
+        print(f"欢迎来到米奇妙妙屋！请出示你的健康码以及72小时核酸证明，并配合测量体温！\n体温测量中，您的体温是：{x}度，需要隔离！")
+    else:
+        print(f"欢迎来到米奇妙妙屋！请出示你的健康码以及72小时核酸证明，并配合测量体温！\n体温测量中，您的体温是：{x}度，体温正常请进！")
+check(37)
+def chengfa(x,y):
+    result_1=x*y
+    return result_1# return的作用是将计算结果从result_1中返回出来，让ta"独立出来"好安到另一个变量上
+r=chengfa(3,5)#   函数体遇到return直接结束
+print(r)
