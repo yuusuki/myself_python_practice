@@ -1,0 +1,43 @@
+#                                                                                          列表的下标索引
+# 注意第一个元素是0不是1，还可以反向索引，最后一个为-1
+print(name_list[1])
+print(name_list[-3])
+# 嵌套列表索引需要嵌套索引
+print(list_1[0][1])
+#                                                                                                      列表的方法
+# 函数是一个封装的代码单元，如果将函数定义为class类的成员，那么函数将会被称为 方法
+#                                    查找某元素的下标:.index
+my_list=["123","456","789"]
+index=my_list.index("789")
+print(f"789的下标为:{index}")
+#                                    修改固定下标的内容的方法
+my_list[1]="233"
+print(my_list)
+#                                    在指定下标处插入元素:.insert
+my_list.insert(1,"1145")
+print(my_list)
+#                         追加元素:.append
+my_list.append("yuusuki")
+print(my_list)
+# 追加元素2:.extend
+my_list.extend(name_list)
+print(my_list)
+#          删除元素:del
+del my_list[-1]
+print(my_list)
+#    删除元素2（可返回）:.pop
+excl_element=my_list.pop(-1)
+print(my_list,"\n",excl_element)
+#  删除元素3（删掉从前往后的第一个匹配项）:.remove
+my_list.remove("张三")
+print(my_list)
+#                         清空列表：.clear
+my_list.clear()
+print(my_list)
+#          统计某元素在列表中的总数:.count
+my_list=[4,5,4,4,5,5,1,65,4,5,4,5,5,45,4,5,5,4,]
+count=my_list.count(4)
+print(count)
+#            统计列表中的元素数量:len(这个是函数)
+count=len(my_list)
+print(count)
