@@ -1,0 +1,23 @@
+
+# 定义变量和列表
+i=0
+my_list=[]
+# 字符串处理并加入列表
+def function(x):
+    """
+
+    :param x: 字符串
+    :return:
+    """
+    x=x[::-1]
+    x=x.upper()
+    my_list.append(x)
+    return
+    # 不建议在函数内改全局变量，可以删掉这行，把循环十次第二行改为“my_list.append(function（input（......））)”
+# 循环十次
+while i < 10:
+    function(input(f"请输入第{i+1}个字符串，共10个"))
+    i += 1
+# 遍历输出
+for i_ in my_list:
+    print(i_)
