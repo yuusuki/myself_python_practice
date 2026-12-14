@@ -1,0 +1,32 @@
+#                                                                                               字符串
+# 字符串是字符的容器，一个字符串中可以存放任意数量的字符
+# 特点：不可变性、有序性、可迭代性
+# 字符串中的每一个字符元素也有其对应下标，顺序是0123...或...-3-2-1
+# 语法：序列对象[开始索引:结束索引:步长](包括头不包尾)
+h = "hello-agents"
+
+print(h[4:6])
+print(h[-11:-2:2])
+#字符串不能进行修改操作，例如：h[5] = "w" .就会报错
+# for i in h:
+#     print(i)
+# 也可以从后往前截取
+print(h[-1:-13:-1])
+print(h[13:0:-1])
+#                                                            字符串的常用方法
+#upper和lower不会改变字符串内容，只是返回改大写/小写后的结果，replace和strip也一样
+# 案例：检验邮箱格式
+email = input("请输入您的邮箱")
+a=email.find("@")
+b=email.find(".")
+# if a==-1 or b==-1:
+#     print("您输入的邮箱格式不正确")
+# else:
+#     print("well,wait a minute")
+
+# 方案二
+if "@" and "." in email:
+    print("ok")
+else:
+    print("error")
+
