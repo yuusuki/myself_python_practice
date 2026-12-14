@@ -1,0 +1,16 @@
+#                                                                                  列表的遍历
+# 可以使用while或者for循环来遍历
+# while
+def function_3(x):
+    index = 0
+    while index<len(x):
+        element=x[index]
+        print(f"这个数字是{element}")
+        index+=1
+function_3(my_list)
+function_3(list_1)
+# for
+def function_4(x):
+    for element in x:
+        print(f"这个数字是 {element}")
+function_4(my_list)
