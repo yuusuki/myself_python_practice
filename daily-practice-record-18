@@ -1,0 +1,9 @@
+#                                                                                                      集合set
+# 特点：不会存在重复元素（自动删除重复元素），无序的，不可重复、可修改
+# 定义方式：
+set1 = {"112","223","114","112","112"}
+set2 = set()# 定义空集合要用小括号
+print(set1)
+print(type(set1))
+# add\remove\pop\clear\different\union\intersection
+# 都是.add\.remove
