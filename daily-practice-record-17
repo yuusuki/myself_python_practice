@@ -1,0 +1,36 @@
+# 计算每个学生的总分、各科平均分，然后一并输出出来
+# 统计各科成绩的最低分、最高分、平均分，并输出
+# 查找成绩优秀（平均分大于90）的学生，并输出
+
+
+# 储存数据
+student = (
+("S001","王林",85,92,78),
+("S002","李慕婉",92,88,95),
+("S003","十三",78,85,82),
+("S004","曾牛",88,79,91),
+("S005","ゆう",95,96,89),
+("S006","王卓",76,82,77),
+("S008","红蝶",89,91,94),
+("S009","许木",86,89,98),
+("S010","遁天",66,59,72)
+)
+# 计算分数并输出
+print("学号\t","学生名称\t","语文\t","数学\t","英语\t","总分\t","平均分")
+for s in student:
+    total = s[2]+s[3]+s[4]
+    avg = total/3
+    print(f"{s}\t","{total}\t","{avg:.1f}\t")
+
+
+# 统计三分并输出
+chinese_grade = []
+math_grade = []
+english_grade = []
+for s in student:
+    chinese_grade.append(s[2])
+    math_grade.append(s[3])
+    english_grade.append(s[4])
+print(f"语文成绩的最高分是{max(chinese_grade)}")
+print(f"数学成绩的最高分是{max(math_grade)}")
+print(f"英语成绩的最高分是{max(english_grade)}")
