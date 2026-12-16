@@ -1,0 +1,55 @@
+# 购物单
+shopping_list = {"蒋介石内裤":{"价格":535,"数量":1},
+                 "王经纬凶兆":{"价格":234,"数量":1},
+                 "灭霸八级甲":{"价格":212,"数量":1},
+                 "颂美铃到膜":{"价格":421,"数量":1}}
+print(shopping_list)
+
+
+# 购物页面
+while True:
+    shopping_cart =  dict()
+    print("################ 购物车系统 ##################")
+    print("#                1.添加购物车                #")
+    print("#                2.修改购物车                #")
+    print("#                3.删除购物车                #")
+    print("#                4.查询购物车                #")
+    print("#                5.退出购物车                #")
+    print("############################################")
+    order = int(input("请选择要执行的操作（1~5）"))
+# 1.添加购物车：用户根据提示音录入商品名称、以及该商品的价格、数量，保存该商品到购物车
+    match order:
+         case 1 :
+            print(shopping_list)
+            add_name = input("请输入您要添加到购物车的物品")
+            if add_name in shopping_list:
+                add_price = float(input("请输入价格"))
+                add_num = int(input("请输入数量"))
+                shopping_cart[add_name] = {"价格":add_price,"数量":add_num}
+                print("已添加成功")
+            else :
+                print("您输入的商品不存在")
+
+         case 2 :
+            change_name = input("请输入您要从购物车修改的物品")
+            if change_name in shopping_cart:
+                cut_num = int(input("您要修改为的数量是多少？"))
+                shopping_cart["数量"] = shopping_cart[cut_num]
+            else :
+                print("您输入的商品在购物车中不存在")
+
+         case 3 :
+            a = shopping_cart[input("请输入你要删除的商品")]
+            if a in shopping_cart:
+                del shopping_cart[a]
+            else :
+                print("您输入的商品在购物车中不存在")
+
+         case 4 :
+             print(shopping_cart)
+
+         case 5 :
+            break
+
+         case _ :
+             print("输入有误,请重新输入")
