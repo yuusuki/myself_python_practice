@@ -1,0 +1,8 @@
+name="深度求索"
+stock_price=38.114
+stock_code=1919810
+stock_price_daily_growth_factor=1.2
+growth_days=12
+price_now=stock_price*growth_days*stock_price_daily_growth_factor
+print(f"公司:{name},股票代码：{stock_code},当前股价：{stock_price}")
+print("每日增长系数：%.2f,经过%d天的增长后，股价达到了：%f"%(stock_price_daily_growth_factor ,growth_days,price_now))
