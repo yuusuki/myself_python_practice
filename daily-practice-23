@@ -1,0 +1,20 @@
+#                                                                                               字典的常用方法
+# 添加或修改：字典名称[key] = value（key不存在是添加、存在是修改）
+# 删除：pop或del   字典名称.pop（key）(会返回key对应的value)  del 字典名称[key](两个一块删)
+# 查询：字典名称.get(key)根据key获取value并返回
+#      字典名称.keys()获取所有的key并返回
+#      字典名称.values()获取所有的value并返回
+#      字典名称.items()获取所有的key-value键值对并返回
+dict1["yuu"] = 650
+print(dict1)
+del dict1[(1,2)]
+print(dict1)
+print(dict1.items())
+a = dict1.get("yuu")
+print(a)
+#                                                                                                   字典的遍历
+# for in dict1.keys()/.items
+for key,value in dict1.items():
+    print(key,value)
+
+#  补充知识：“*”也有解包的功能  *“1,2,3” = “1”,"2","3"
