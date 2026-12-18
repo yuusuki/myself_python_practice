@@ -1,0 +1,25 @@
+#                                                                                                      集合set
+# 特点：不会存在重复元素（自动删除重复元素），无序的，不可重复、可修改
+# 定义方式：
+set1 = {"112","223","114","112","112"}
+set2 = set()# 定义空集合要用小括号
+print(set1)
+print(type(set1))
+# add\remove\pop\clear\different\union\intersection
+# 都是.add\.remove
+
+#                                                                                                           字典
+# 储存的是键值对/哈希表（hash）/映射（map）类型的数据，可以根据键(key)找到对应的值（value）
+# 应用场景:储存成绩，王林（key）的成绩是555（value）
+dict1 = {"张三":480,"李四":555,"王五":623,(1,2):233}# 定义用{}、元组可以做key
+dict2 = dict()
+dict3 = {}
+print(type(dict3))
+# 特点：键不能重复、但可以修改,如果key重复了，后面的会替换前面的
+
+# 根据key获取value
+score_wang = dict1["王五"]# 访问用[]
+print(score_wang)
+dict1["王五"] = 666  # 字典是可以修改value的，key不能修改
+print(dict1)
+# 注意：value可以是任何值，但是key不能为可变类型（列表、集合、字典）
