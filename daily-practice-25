@@ -1,0 +1,19 @@
+# 函数的参数类型也可以是一个函数
+# 例：
+"""
+def add(x,y):
+    return x+y
+def subtract(x,y):
+    return x-y
+def calc(x,y,oper):
+    return oper(x,y)"""#(oper是一个函数，参数oper=函数oper(x,y)输出的内容)
+
+#                                                                                                 匿名函数
+# 也可以通过lambda表达式来声明函数，只适用于简单单行函数
+# 例：
+"""
+lambda x,y，z:【具体函数内容】
+# 使用示例：
+line = lambda :print('------------------------------')
+"""
+# 注意，匿名函数会自动返回值，不用加return
