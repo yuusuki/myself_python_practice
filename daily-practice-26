@@ -1,0 +1,46 @@
+# 选修足球学生名单
+fb_set = {"王林", "曾牛", "徐立国", "通天", "天运子", "韩立", "厉飞雨", "乌丑", "紫灵"}
+# 选修篮球学生名单
+bb_set = {"张铁", "墨居仁", "王林", "姜老道", "曾牛", "王蝉", "韩立", "天运子", "李化元", "厉飞雨", "云露"}
+# 选修法语学生名单
+fr_set = {"许木", "王卓", "十三", "虎咆", "姜老道", "天运子", "红蝶", "厉飞雨", "韩立", "曾牛"}
+# 选修艺术学生名单
+art_set = {"通天", "天运子", "韩立", "虎咆", "姜老道", "紫灵"}
+
+# 找出同时选修了法语和艺术的学生
+print(f"同时选修了法语和艺术的学生有{fr_set.intersection(art_set)}")# &符号也可以用于求交集
+
+
+# 找出同时选修了所有四门课的学生
+print(f"同时选修了所有四门课的学生有{fb_set & art_set & bb_set & fr_set}")
+
+# 找出选修了足球，但是没有选修篮球的学生
+print(f"选修了足球但是没有选修篮球的学生有{fb_set.difference(bb_set)}")# 求差集也可以用-符号
+print(fb_set-bb_set)# 还可以用集合推导式(列表也能用，符号不同）
+set1 = {s for s in fb_set if s  not in bb_set}
+print(set1)
+# 统计每一个学生选修的课程数量
+wanglin = 0
+for i in fb_set,bb_set,art_set,fr_set:
+    if "王林" in i :
+        wanglin += 1
+
+name_set = fb_set|bb_set|fr_set|art_set# 取并集运算符是“|”
+print(name_set)
+
+for i in name_set:
+    a=0
+    if i in fb_set:
+        a+=1
+    if i in bb_set:
+        a+=1
+    if i in fr_set:
+        a+=1
+    if i in art_set:
+        a+=1
+    print(f"{i}共选了{a}门课")
+
+# 老师做法：先在列表获取全部选课（通过解包“*”），通过列表的 count语法计数
+all_list = [*fb_set,*bb_set,*fr_set,*art_set]
+for i in name_set:
+    print(f"{i}共选了{all_list.count(i)}门课")
