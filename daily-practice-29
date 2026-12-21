@@ -1,0 +1,27 @@
+#                                                                                                    类与对象
+
+# 流程：1.定义类，为对象分一个类 ➡️ 2.先初始化一个实例并传入参数 ➡️ 3.定义方法，描述对这一类的对象该如何处理 ➡️ 4.创建具体的对象，并调用方法进行处理
+
+
+# 定义类的第一种方法 (类名的每个单词的首字母都是大写，单词之间没有分隔符，比如：UserInfo)（不推荐使用这种方法）
+"""
+class car:
+    pass
+# 创建对象（一个类可以有多个对象）
+c1 = car()        # car是类，c1是对象
+c1.brand = "BMW"
+c1.color = "红色"
+c1.price = 500000   # brand和price都是属性
+print(c1.__dict__)    # __dict__会将对象的所有属性使用字典形式输出出来
+print(c1.brand)
+"""
+
+# 直接print(c1)时输出的是c1的地址
+# 定义类的第二种方法
+class car:
+    def __init__(self,c_brand,c_color,c_price): # self是对象参数，作用是初始化出一个实例，c_brand这些是传入的参数
+                                                # c_brand这些都是用来接受值的参数
+        self.brand = c_brand                    #表示self的brand属性就是c_brand这个参数所接收到的传进来的值
+        self.color = c_color
+        self.price = c_price
+        print("car类型的对象初始化完毕，对象属性已经添加完毕")
