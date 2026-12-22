@@ -1,0 +1,27 @@
+#                                                                                                             实例方法
+#                                                                                                             魔法方法
+# 魔法方法使用时不用自己调用，python会自动调用
+
+# 创建对象
+c1 = car("BMW","红色",500000)
+total = c1.total_cost(0.9,0.1)                 # 输入discount和rate
+c1.running()    # 实例方法需要自己调用
+c2 = car("BMW","红色",500000)
+print(f"提车总价为：{total}")
+print(c1)
+print(c2)
+print(c1 == c2)
+print(c1 < c2)
+
+
+#                                                                                                    异常处理
+"""
+try:
+    【可能会出错的代码】
+    
+except 【错误类型】 as 【变量】  # 捕获错误储存到【变量】中
+                             # 想捕获所有的异常时，把【错误类型】改为Exception 
+    【代码错误时执行的代码】
+finally ：
+    【无论程序有没有出现异常都要执行的代码】
+"""
